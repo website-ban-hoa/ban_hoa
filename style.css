@@ -1,0 +1,90 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #f8f1e7;
+}
+p {
+    font-family: "Great Vibes", cursive;
+    font-size: 50px;
+    position: relative;
+    z-index: 2;    
+    color: rgb(106, 11, 11); 
+}
+header {
+    position: relative;
+    text-align: center;
+    padding: 20px 20px;
+    font-weight: bold;
+    background: url("hoa1.jpg") no-repeat center/cover;
+    background-size: cover;
+}
+header::after {
+    content: "";
+    position: absolute;
+    inset: 0; 
+    background: rgba(227, 143, 161, 0.45); 
+    z-index: 0; 
+}
+header span {
+    position: relative;
+    z-index: 1; 
+    font-size: 100px;
+    font-family: "Dancing Script", cursive;
+    color: #ffffff;
+    text-shadow: 2px 3px 8px rgba(17, 15, 15, 0.5);
+    display: inline-block;
+}
+nav {
+  background: #d86c88;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: #fff7f2;
+  text-decoration: none;
+  font-size: 20px;
+  margin: 0 18px;
+  font-weight: bold;
+}
+.container {
+  width: 90%;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.product {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+.product img {
+  width: 100%;
+  height: 250px;  
+  object-fit: cover; 
+  border-radius: 10px;
+}
+.product h1 {
+  color: #d2577a;
+  font-size: 30px;
+}
+.price {
+  color: #a13452;
+  font-size: 25px;
+  font-weight: bold;
+}
+.product button {
+  background: #d86c88;
+  font-size: 20px;
+  color: white;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.product button:hover {
+  background: #b14d6b;
+}
